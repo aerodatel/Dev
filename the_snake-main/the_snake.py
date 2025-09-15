@@ -135,7 +135,6 @@ def main():
 
         snake.update_direction()
 
-        # Проверка столкновений с границами
         head_x, head_y = snake.get_head_position()
         if (
             head_x < 0 or head_x >= SCREEN_WIDTH
@@ -153,10 +152,8 @@ def main():
             print(snake.positions)
             print(apple.position)
 
-        # Очистка фона
         screen.fill(BOARD_BACKGROUND_COLOR)
         snake.move()
-        # Отрисовка объектов
         apple.draw()
         snake.draw()
         print(snake.positions)
