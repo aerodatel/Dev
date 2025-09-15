@@ -45,7 +45,6 @@ class GameObject:
 
     def draw(self):
         pass
-        # либо тут Pass
 
 
 class Apple(GameObject):
